@@ -1,4 +1,4 @@
-Interface / Input
+## Interface / Input
 
 • Select Shape: from a few predefined shapes as well as well as the custom shape option.
 
@@ -14,8 +14,9 @@ Output Options
 Create a set of images to choose the best one among the produced images.
 Implementation:
 
-Language of your choice.
-Need to develop:
+## Language of your choice.
+
+## Need to develop:
 
 • A parsing algorithm to process the raw text input.
 
