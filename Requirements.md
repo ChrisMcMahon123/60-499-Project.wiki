@@ -16,8 +16,6 @@ Implementation:
 
 ## Language of your choice.
 
-## Need to develop:
-
 • A parsing algorithm to process the raw text input.
 
 • A placement algorithm to determine how the text will be placed within the image.
