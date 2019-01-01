@@ -17,6 +17,8 @@ Android Requirements
    - Select the Qt Windows versions in order to build for the Windows Desktop
    - Select the Qt Android versions to build for Android devices
 
+![](https://drive.google.com/file/d/1fMO3QXuvPkmdCea3a9wFm2ccc7M0SH0i/view?usp=sharing)
+
 4) Finish the installation
 
 5) When launching Qt Creator, go to 'Tools' then 'Options'
