@@ -24,11 +24,9 @@ Android Requirements
 5) When launching Qt Creator, go to 'Tools' then 'Options'
     - In options, go to 'Devices'
     - Properly set the directories for the Android SDK and NDK. The java version should be correctly selected already
-    
-![Android Setup](https://github.com/ChrisMcMahon123/60-499-Project/blob/master/Documentation/Android%20Setup.PNG)
-
-
     - Once finished, restart Qt Creator
+
+![Android Setup](https://github.com/ChrisMcMahon123/60-499-Project/blob/master/Documentation/Android%20Setup.PNG)
 
 6) Upon restarting, go back to 'Tools', 'Options' then 'Kits'
     - Should see Android kits and Windows kits
