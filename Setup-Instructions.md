@@ -7,6 +7,13 @@ Android Requirements
 
 - Java 1.8
 
+Windows Install
+
+Use this site as a reference as well
+
+https://stackoverflow.com/questions/47773289/debugging-in-qtcreator-using-msvc2017-compiler?rq=1
+
+
 1) Download the VPlay SDK from https://v-play.net/
     - Need to create an account and sign in
 
