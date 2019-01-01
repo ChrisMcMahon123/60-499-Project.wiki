@@ -16,6 +16,7 @@ Android Requirements
    - Found in the install directory 'V-PlaySDK'
    - Select the Qt Windows versions in order to build for the Windows Desktop
    - Select the Qt Android versions to build for Android devices
+
 ![Windows Install](https://github.com/ChrisMcMahon123/60-499-Project/blob/master/Documentation/Windows%20Install.PNG)
 
 4) Finish the installation
@@ -23,6 +24,10 @@ Android Requirements
 5) When launching Qt Creator, go to 'Tools' then 'Options'
     - In options, go to 'Devices'
     - Properly set the directories for the Android SDK and NDK. The java version should be correctly selected already
+    
+![Android Setup](https://github.com/ChrisMcMahon123/60-499-Project/blob/master/Documentation/Android%20Setup.PNG)
+
+
     - Once finished, restart Qt Creator
 
 6) Upon restarting, go back to 'Tools', 'Options' then 'Kits'
