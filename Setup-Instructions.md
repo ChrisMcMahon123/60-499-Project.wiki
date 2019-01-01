@@ -5,6 +5,7 @@ Android Requirements
 - Android NDK - Revision 17c
   https://developer.android.com/ndk/downloads/older_releases
 
+- Note: DO NOT INSTALL THE NDK THROUGH ANDROID STUDIO
 - Java 1.8
 
 Windows Install
