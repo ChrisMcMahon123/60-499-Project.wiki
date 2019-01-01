@@ -16,8 +16,7 @@ Android Requirements
    - Found in the install directory 'V-PlaySDK'
    - Select the Qt Windows versions in order to build for the Windows Desktop
    - Select the Qt Android versions to build for Android devices
-
-![](https://drive.google.com/file/d/1fMO3QXuvPkmdCea3a9wFm2ccc7M0SH0i/view?usp=sharing)
+![Windows Install](https://github.com/ChrisMcMahon123/60-499-Project/blob/master/Documentation/Windows%20Install.PNG)
 
 4) Finish the installation
 
