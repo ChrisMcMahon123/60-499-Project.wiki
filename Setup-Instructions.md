@@ -12,9 +12,6 @@ Windows Install
 
 Use this site as a reference as well
 
-https://stackoverflow.com/questions/47773289/debugging-in-qtcreator-using-msvc2017-compiler?rq=1
-
-
 1) Download the VPlay SDK from https://v-play.net/
     - Need to create an account and sign in
 
@@ -28,6 +25,8 @@ https://stackoverflow.com/questions/47773289/debugging-in-qtcreator-using-msvc20
 
 ![Windows Install](https://github.com/ChrisMcMahon123/60-499-Project/blob/master/Documentation/Windows%20Install.PNG)
 
+   Note: We are using the MinGW compiler, the MSVC ones are NOT necessary!
+ 
 4) Finish the installation
 
 5) When launching Qt Creator, go to 'Tools' then 'Options'
@@ -41,4 +40,4 @@ https://stackoverflow.com/questions/47773289/debugging-in-qtcreator-using-msvc20
     - Should see Android kits and Windows kits
 
 7) When creating new projects or existing project, should be able to select those kits
-
+   - make sure the MinGW kit is selected to properly run the application on the windows desktop
